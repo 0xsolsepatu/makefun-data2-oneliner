@@ -14,6 +14,9 @@ LINE = (
     "and no human will ever grep their way into my business again."
 )
 
+# data2 is not a name, it is a hiding place: one label for every
+# variable, and no grep trail back to whoever wrote the code.
+
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
